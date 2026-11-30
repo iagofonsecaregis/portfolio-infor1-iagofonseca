@@ -1,170 +1,292 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Meu Portfólio</title>
-    <link rel="stylesheet" href="css/style.css" />
+    <title>Meu Portfólio | Iago Fonseca Régis</title>
+    <script src="https://cdn.tailwindcss.com"></script>
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: "#00e87a",
+            },
+          },
+        },
+      };
+    </script>
   </head>
-  <body>
+
+  <body
+    class="bg-slate-950 text-slate-200 antialiased selection:bg-emerald-400/20 selection:text-emerald-300 min-h-screen flex flex-col"
+  >
     <!-- ======================================================
-       CABEÇALHO COM NAVEGAÇÃO
-       ====================================================== -->
-    <header>
-      <div class="header-inner">
-        <div class="header-brand">
-          <span class="nome">Iago Fonseca Régis</span>
-          <span class="titulo">Estudante de Informática</span>
+         CABEÇALHO COM NAVEGAÇÃO
+         ====================================================== -->
+    <header
+      class="sticky top-0 z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800/80"
+    >
+      <div
+        class="max-w-5xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-3"
+      >
+        <div class="text-center sm:text-left">
+          <span class="block text-lg font-bold tracking-tight text-white">
+            Iago Fonseca Régis
+          </span>
+          <span class="block text-xs font-medium text-emerald-400">
+            Estudante de Informática
+          </span>
         </div>
 
-        <nav>
-          <a href="index.html" class="ativo">Início</a>
-          <a href="sobre.html">Sobre Mim</a>
-          <a href="contato.html">Contato</a>
+        <nav class="flex items-center gap-2 text-sm font-medium">
+          <a
+            href="index.html"
+            aria-current="page"
+            class="px-4 py-2 rounded-lg bg-emerald-400/10 text-emerald-400 border border-emerald-400/30 transition"
+          >
+            Início
+          </a>
+          <a
+            href="sobre.html"
+            class="px-4 py-2 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800/70 transition"
+          >
+            Sobre Mim
+          </a>
+          <a
+            href="contato.html"
+            class="px-4 py-2 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800/70 transition"
+          >
+            Contato
+          </a>
         </nav>
       </div>
     </header>
 
     <!-- ======================================================
-       CONTEÚDO PRINCIPAL
-       ====================================================== -->
-    <main>
+         CONTEÚDO PRINCIPAL
+         ====================================================== -->
+    <main class="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-12 sm:py-16 space-y-16">
       <!-- HERO -->
-      <section class="hero-split">
-        <div class="hero-text">
-          
-          <h1>
+      <section
+        class="flex flex-col-reverse md:flex-row items-center justify-between gap-10 pt-2"
+      >
+        <div class="flex-1 text-center md:text-left space-y-5">
+          <span
+            class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-400/10 text-emerald-400 border border-emerald-400/20"
+          >
+            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+            Portfólio Acadêmico · Informática
+          </span>
+
+          <h1
+            class="text-4xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight"
+          >
             Olá, eu sou<br />
-            <span>Iago Fonseca Régis</span>
+            <span
+              class="bg-gradient-to-r from-emerald-400 to-teal-300 bg-clip-text text-transparent"
+            >
+              Iago Fonseca Régis
+            </span>
           </h1>
 
-          <p class="hero-desc">
+          <p class="text-base sm:text-lg text-slate-400 max-w-xl mx-auto md:mx-0 leading-relaxed">
             Estudante de Informática apaixonado por tecnologia, criação de
             interfaces e resolução de problemas através do código.
           </p>
 
-          <div class="hero-actions">
-            <a href="sobre.html" class="btn btn-primary">Sobre mim</a>
-            <a href="contato.html" class="btn btn-outline">Entrar em contato</a>
+          <div
+            class="flex flex-wrap items-center justify-center md:justify-start gap-4 pt-2"
+          >
+            <a
+              href="sobre.html"
+              class="px-6 py-3 rounded-xl bg-emerald-400 hover:bg-emerald-300 text-slate-950 font-semibold text-sm shadow-lg shadow-emerald-400/15 transition"
+            >
+              Sobre mim
+            </a>
+            <a
+              href="contato.html"
+              class="px-6 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-100 font-semibold text-sm border border-slate-700/80 transition"
+            >
+              Entrar em contato
+            </a>
           </div>
         </div>
 
-        <div class="hero-image">
+        <div class="relative shrink-0">
+          <div
+            class="absolute -inset-1.5 rounded-full bg-gradient-to-tr from-emerald-400/40 to-cyan-400/20 blur-md"
+          ></div>
           <img
             src="img/profile-photo.jpeg"
             alt="Foto de perfil – Iago Fonseca Régis"
-            class="hero-avatar"
-            width="200"
-            height="200"
+            class="relative w-44 h-44 sm:w-52 sm:h-52 rounded-full object-cover border-2 border-emerald-400/50 shadow-2xl"
+            width="208"
+            height="208"
           />
         </div>
       </section>
 
-      <div class="divider"></div>
+      <hr class="border-slate-800/80" />
 
       <!-- TECNOLOGIAS -->
-      <section class="section-tecnologias">
-        <p class="section-label">// stack</p>
-        <h2 class="section-title">Tecnologias</h2>
-        <p class="section-desc">
-          Linguagens e tecnologias que estou aprendendo e utilizando nas minhas
-          atividades.
-        </p>
+      <section class="space-y-6">
+        <div class="space-y-1.5">
+          <p class="font-mono text-xs uppercase tracking-widest text-emerald-400">
+            // stack
+          </p>
+          <h2 class="text-2xl sm:text-3xl font-bold text-white">Tecnologias</h2>
+          <p class="text-slate-400 text-sm sm:text-base max-w-2xl">
+            Linguagens e tecnologias que estou aprendendo e utilizando nas minhas
+            atividades.
+          </p>
+        </div>
 
-        <div class="tech-grid">
-          <div class="tech-card">
-            <div class="tech-icon">
-              <i class="fa-brands fa-html5" style="color: #00e87a"></i>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div
+            class="group p-5 rounded-2xl bg-slate-900/70 border border-slate-800 hover:border-emerald-400/50 hover:-translate-y-0.5 transition-all flex items-center gap-4"
+          >
+            <div
+              class="w-12 h-12 rounded-xl bg-emerald-400/10 border border-emerald-400/20 flex items-center justify-center text-2xl shrink-0"
+            >
+              <i class="fa-brands fa-html5 text-[#00e87a]"></i>
             </div>
-            <div class="tech-info">
-              <span class="tech-name">HTML5</span>
-              <span class="tech-level">Iniciante</span>
+            <div>
+              <span class="block font-semibold text-white">HTML5</span>
+              <span class="block text-xs text-slate-400 mt-0.5">Iniciante</span>
             </div>
           </div>
 
-          <div class="tech-card">
-            <div class="tech-icon">
-              <i class="fa-brands fa-css3" style="color: #00e87a"></i>
+          <div
+            class="group p-5 rounded-2xl bg-slate-900/70 border border-slate-800 hover:border-emerald-400/50 hover:-translate-y-0.5 transition-all flex items-center gap-4"
+          >
+            <div
+              class="w-12 h-12 rounded-xl bg-emerald-400/10 border border-emerald-400/20 flex items-center justify-center text-2xl shrink-0"
+            >
+              <i class="fa-brands fa-css3 text-[#00e87a]"></i>
             </div>
-            <div class="tech-info">
-              <span class="tech-name">CSS3</span>
-              <span class="tech-level">Iniciante</span>
-            </div>
-          </div>
-
-          <div class="tech-card">
-            <div class="tech-icon">
-              <i class="fa-brands fa-php" style="color: #00e87a"></i>
-            </div>
-            <div class="tech-info">
-              <span class="tech-name">PHP</span>
-              <span class="tech-level">Iniciante</span>
+            <div>
+              <span class="block font-semibold text-white">CSS3</span>
+              <span class="block text-xs text-slate-400 mt-0.5">Iniciante</span>
             </div>
           </div>
 
-          <div class="tech-card">
-            <div class="tech-icon">
-              <i class="fa-brands fa-js" style="color: #00e87a"></i>
+          <div
+            class="group p-5 rounded-2xl bg-slate-900/70 border border-slate-800 hover:border-emerald-400/50 hover:-translate-y-0.5 transition-all flex items-center gap-4"
+          >
+            <div
+              class="w-12 h-12 rounded-xl bg-emerald-400/10 border border-emerald-400/20 flex items-center justify-center text-2xl shrink-0"
+            >
+              <i class="fa-brands fa-php text-[#00e87a]"></i>
             </div>
-            <div class="tech-info">
-              <span class="tech-name">JavaScript</span>
-              <span class="tech-level">Iniciante</span>
+            <div>
+              <span class="block font-semibold text-white">PHP</span>
+              <span class="block text-xs text-slate-400 mt-0.5">Iniciante</span>
+            </div>
+          </div>
+
+          <div
+            class="group p-5 rounded-2xl bg-slate-900/70 border border-slate-800 hover:border-emerald-400/50 hover:-translate-y-0.5 transition-all flex items-center gap-4"
+          >
+            <div
+              class="w-12 h-12 rounded-xl bg-emerald-400/10 border border-emerald-400/20 flex items-center justify-center text-2xl shrink-0"
+            >
+              <i class="fa-brands fa-js text-[#00e87a]"></i>
+            </div>
+            <div>
+              <span class="block font-semibold text-white">JavaScript</span>
+              <span class="block text-xs text-slate-400 mt-0.5">Iniciante</span>
             </div>
           </div>
         </div>
       </section>
 
-      <div class="divider"></div>
+      <hr class="border-slate-800/80" />
 
       <!-- FERRAMENTAS -->
-      <section class="section-ferramentas">
-        <p class="section-label">// ferramentas</p>
-        <h2 class="section-title">Ferramentas</h2>
-        <p class="section-desc">
-          Ferramentas que utilizo no dia a dia durante o desenvolvimento das
-          minhas atividades.
-        </p>
+      <section class="space-y-6">
+        <div class="space-y-1.5">
+          <p class="font-mono text-xs uppercase tracking-widest text-emerald-400">
+            // ferramentas
+          </p>
+          <h2 class="text-2xl sm:text-3xl font-bold text-white">Ferramentas</h2>
+          <p class="text-slate-400 text-sm sm:text-base max-w-2xl">
+            Ferramentas que utilizo no dia a dia durante o desenvolvimento das
+            minhas atividades.
+          </p>
+        </div>
 
-        <div class="tool-list">
-          <div class="tool-tag">
-            <span class="dot"></span>Visual Studio Code
+        <div class="flex flex-wrap gap-3">
+          <div
+            class="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-slate-900/80 border border-slate-800 text-sm font-medium text-slate-200"
+          >
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            Visual Studio Code
           </div>
-          <div class="tool-tag"><span class="dot"></span>Git</div>
-          <div class="tool-tag"><span class="dot"></span>GitHub</div>
+
+          <div
+            class="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-slate-900/80 border border-slate-800 text-sm font-medium text-slate-200"
+          >
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            Git
+          </div>
+
+          <div
+            class="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-slate-900/80 border border-slate-800 text-sm font-medium text-slate-200"
+          >
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            GitHub
+          </div>
         </div>
       </section>
 
-      <div class="divider"></div>
+      <hr class="border-slate-800/80" />
 
       <!-- GITHUB E ATIVIDADES -->
-      <section class="section-links">
-        <p class="section-label">// projetos</p>
-        <h2 class="section-title">GitHub & Atividades</h2>
-        <p class="section-desc">
-          Confira meu perfil no GitHub e o repositório com as atividades de PHP
-          desenvolvidas na disciplina.
-        </p>
+      <section class="space-y-6">
+        <div class="space-y-1.5">
+          <p class="font-mono text-xs uppercase tracking-widest text-emerald-400">
+            // projetos
+          </p>
+          <h2 class="text-2xl sm:text-3xl font-bold text-white">
+            GitHub &amp; Atividades
+          </h2>
+          <p class="text-slate-400 text-sm sm:text-base max-w-2xl">
+            Confira meu perfil no GitHub e o repositório com as atividades de PHP
+            desenvolvidas na disciplina.
+          </p>
+        </div>
 
-        <div class="links-grid">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
           <a
             href="https://github.com/iagofonsecaregis"
             target="_blank"
             rel="noopener noreferrer"
-            class="link-card"
+            class="group p-6 rounded-2xl bg-slate-900/70 border border-slate-800 hover:border-emerald-400/50 transition-all flex items-start gap-4"
           >
-            <div class="link-card-icon">
-              <i class="fa-brands fa-github" style="color: #00e87a"></i>
+            <div
+              class="w-12 h-12 rounded-xl bg-emerald-400/10 border border-emerald-400/20 flex items-center justify-center text-2xl shrink-0"
+            >
+              <i class="fa-brands fa-github text-[#00e87a]"></i>
             </div>
-            <div class="link-card-text">
-              <span class="link-card-title">Perfil no GitHub</span>
-              <span class="link-card-desc"
-                >Veja todos os meus repositórios e projetos públicos.</span
+            <div class="space-y-1.5">
+              <span
+                class="block text-lg font-semibold text-white group-hover:text-emerald-400 transition-colors"
               >
-              <span class="link-card-url">github.com/iagofonsecaregis →</span>
+                Perfil no GitHub
+              </span>
+              <span class="block text-sm text-slate-400">
+                Veja todos os meus repositórios e projetos públicos.
+              </span>
+              <span
+                class="inline-block pt-1 font-mono text-xs text-emerald-400 group-hover:translate-x-1 transition-transform"
+              >
+                github.com/iagofonsecaregis →
+              </span>
             </div>
           </a>
 
@@ -172,19 +294,27 @@
             href="https://github.com/iagofonsecaregis/atividades-php"
             target="_blank"
             rel="noopener noreferrer"
-            class="link-card"
+            class="group p-6 rounded-2xl bg-slate-900/70 border border-slate-800 hover:border-emerald-400/50 transition-all flex items-start gap-4"
           >
-            <div class="link-card-icon">
-              <i class="fa-brands fa-php" style="color: #00e87a"></i>
+            <div
+              class="w-12 h-12 rounded-xl bg-emerald-400/10 border border-emerald-400/20 flex items-center justify-center text-2xl shrink-0"
+            >
+              <i class="fa-brands fa-php text-[#00e87a]"></i>
             </div>
-            <div class="link-card-text">
-              <span class="link-card-title">Atividades de PHP</span>
-              <span class="link-card-desc"
-                >Questões e exercícios desenvolvidos na disciplina de PHP.</span
+            <div class="space-y-1.5">
+              <span
+                class="block text-lg font-semibold text-white group-hover:text-emerald-400 transition-colors"
               >
-              <span class="link-card-url"
-                >github.com/iagofonsecaregis/atividades-php →</span
+                Atividades de PHP
+              </span>
+              <span class="block text-sm text-slate-400">
+                Questões e exercícios desenvolvidos na disciplina de PHP.
+              </span>
+              <span
+                class="inline-block pt-1 font-mono text-xs text-emerald-400 group-hover:translate-x-1 transition-transform"
               >
+                github.com/iagofonsecaregis/atividades-php →
+              </span>
             </div>
           </a>
         </div>
@@ -192,15 +322,21 @@
     </main>
 
     <!-- ======================================================
-       RODAPÉ
-       ====================================================== -->
-    <footer>
-      <div class="footer-inner">
-        <p class="footer-copy">
-          © 2026 <strong>Iago Fonseca Régis</strong> — Portfólio desenvolvido na
-          disciplina de HTML/CSS.
+         RODAPÉ
+         ====================================================== -->
+    <footer class="border-t border-slate-800/80 bg-slate-950/90">
+      <div
+        class="max-w-5xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-slate-400"
+      >
+        <p class="text-center sm:text-left">
+          © 2026 <strong class="text-white">Iago Fonseca Régis</strong> —
+          Portfólio desenvolvido na disciplina de HTML/CSS.
         </p>
-        <span class="footer-badge">3º Bimestre · 2026</span>
+        <span
+          class="px-3 py-1 rounded-full text-xs font-medium bg-slate-900 text-emerald-400 border border-slate-800"
+        >
+          3º Bimestre · 2026
+        </span>
       </div>
     </footer>
   </body>
