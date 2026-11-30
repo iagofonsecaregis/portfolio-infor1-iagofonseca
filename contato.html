@@ -1,68 +1,136 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Contato – Iago Fonseca Régis</title>
-    <link rel="stylesheet" href="css/style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: "#00e87a",
+            },
+          },
+        },
+      };
+    </script>
   </head>
-  <body>
+
+  <body
+    class="bg-slate-950 text-slate-200 antialiased selection:bg-emerald-400/20 selection:text-emerald-300 min-h-screen flex flex-col"
+  >
     <!-- ======================================================
-       CABEÇALHO COM NAVEGAÇÃO
-       ====================================================== -->
-    <header>
-      <div class="header-inner">
-        <div class="header-brand">
-          <span class="nome">Iago Fonseca Régis</span>
-          <span class="titulo">Estudante de Informática</span>
+         CABEÇALHO COM NAVEGAÇÃO
+         ====================================================== -->
+    <header
+      class="sticky top-0 z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800/80"
+    >
+      <div
+        class="max-w-5xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-3"
+      >
+        <div class="text-center sm:text-left">
+          <span class="block text-lg font-bold tracking-tight text-white">
+            Iago Fonseca Régis
+          </span>
+          <span class="block text-xs font-medium text-emerald-400">
+            Estudante de Informática
+          </span>
         </div>
 
-        <nav>
-          <a href="index.html">Início</a>
-          <a href="sobre.html">Sobre Mim</a>
-          <a href="contato.html" class="ativo">Contato</a>
+        <nav class="flex items-center gap-2 text-sm font-medium">
+          <a
+            href="index.html"
+            class="px-4 py-2 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800/70 transition"
+          >
+            Início
+          </a>
+          <a
+            href="sobre.html"
+            class="px-4 py-2 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800/70 transition"
+          >
+            Sobre Mim
+          </a>
+          <a
+            href="contato.html"
+            aria-current="page"
+            class="px-4 py-2 rounded-lg bg-emerald-400/10 text-emerald-400 border border-emerald-400/30 transition"
+          >
+            Contato
+          </a>
         </nav>
       </div>
     </header>
 
     <!-- ======================================================
-       CONTEÚDO PRINCIPAL
-       ====================================================== -->
-    <main>
+         CONTEÚDO PRINCIPAL
+         ====================================================== -->
+    <main class="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-12 sm:py-16 space-y-10">
       <!-- HERO DA PÁGINA -->
-      <section class="contato-hero">
-        <p class="section-label">// contato</p>
-        <h1 class="section-title">Vamos conversar?</h1>
-        <p class="section-desc">
+      <section class="space-y-2 border-b border-slate-800/80 pb-8">
+        <p class="font-mono text-xs uppercase tracking-widest text-emerald-400">
+          // contato
+        </p>
+        <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white">
+          Vamos conversar?
+        </h1>
+        <p class="text-slate-400 text-base sm:text-lg max-w-2xl leading-relaxed">
           Estou sempre aberto a novas conexões, aprendizados e oportunidades.
           Escolha a forma que preferir para entrar em contato.
         </p>
       </section>
 
       <!-- BLOCO INTRODUTÓRIO -->
-      <div class="contato-intro">
-        Olá! Sou <strong>Iago Fonseca Régis</strong>, estudante de Informática.
-        Se você quiser trocar uma ideia sobre tecnologia, colaborar em algum
-        projeto ou apenas dizer um oi, pode me contatar pelos canais abaixo.
-        Responderei assim que possível!
+      <div
+        class="p-6 rounded-2xl bg-slate-900/60 border border-slate-800 flex items-start gap-4 text-slate-300 text-sm sm:text-base leading-relaxed"
+      >
+        <div
+          class="w-10 h-10 rounded-xl bg-emerald-400/10 border border-emerald-400/20 flex items-center justify-center text-emerald-400 shrink-0 mt-0.5"
+        >
+          <i class="fa-regular fa-comment-dots text-base"></i>
+        </div>
+        <p>
+          Olá! Sou <strong class="text-white">Iago Fonseca Régis</strong>,
+          estudante de Informática. Se você quiser trocar uma ideia sobre
+          tecnologia, colaborar em algum projeto ou apenas dizer um oi, pode me
+          contatar pelos canais abaixo. Responderei assim que possível!
+        </p>
       </div>
 
       <!-- CARDS DE CONTATO -->
       <section>
-        <div class="contato-grid">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
           <!-- E-mail -->
-          <a href="mailto:iagofonsecaregis@gmail.com" class="contato-card">
-            <div class="contato-card-icon">
-              <i class="fa-regular fa-envelope" style="color: #00e87a"></i>
+          <a
+            href="mailto:iagofonsecaregis@gmail.com"
+            class="group p-6 rounded-2xl bg-slate-900/70 border border-slate-800 hover:border-emerald-400/50 transition-all flex items-center justify-between gap-4"
+          >
+            <div class="flex items-center gap-4 min-w-0">
+              <div
+                class="w-12 h-12 rounded-xl bg-emerald-400/10 border border-emerald-400/20 flex items-center justify-center text-2xl shrink-0"
+              >
+                <i class="fa-regular fa-envelope text-[#00e87a]"></i>
+              </div>
+              <div class="min-w-0">
+                <span class="block text-xs font-semibold uppercase tracking-wider text-slate-400">
+                  E-mail
+                </span>
+                <span
+                  class="block text-base sm:text-lg font-semibold text-white group-hover:text-emerald-400 transition-colors truncate"
+                >
+                  iagofonsecaregis@gmail.com
+                </span>
+              </div>
             </div>
-            <div class="contato-card-info">
-              <span class="contato-card-label">E-mail</span>
-              <span class="contato-card-value">iagofonsecaregis@gmail.com</span>
-            </div>
+
+            <i
+              class="fa-solid fa-arrow-up-right-from-square text-slate-500 group-hover:text-emerald-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all shrink-0 text-sm"
+            ></i>
           </a>
 
           <!-- GitHub -->
@@ -70,32 +138,50 @@
             href="https://github.com/iagofonsecaregis"
             target="_blank"
             rel="noopener noreferrer"
-            class="contato-card"
+            class="group p-6 rounded-2xl bg-slate-900/70 border border-slate-800 hover:border-emerald-400/50 transition-all flex items-center justify-between gap-4"
           >
-            <div class="contato-card-icon">
-              <i class="fa-brands fa-github" style="color: #00e87a"></i>
-            </div>
-            <div class="contato-card-info">
-              <span class="contato-card-label">GitHub</span>
-              <span class="contato-card-value"
-                >github.com/iagofonsecaregis</span
+            <div class="flex items-center gap-4 min-w-0">
+              <div
+                class="w-12 h-12 rounded-xl bg-emerald-400/10 border border-emerald-400/20 flex items-center justify-center text-2xl shrink-0"
               >
+                <i class="fa-brands fa-github text-[#00e87a]"></i>
+              </div>
+              <div class="min-w-0">
+                <span class="block text-xs font-semibold uppercase tracking-wider text-slate-400">
+                  GitHub
+                </span>
+                <span
+                  class="block text-base sm:text-lg font-semibold text-white group-hover:text-emerald-400 transition-colors truncate"
+                >
+                  github.com/iagofonsecaregis
+                </span>
+              </div>
             </div>
+
+            <i
+              class="fa-solid fa-arrow-up-right-from-square text-slate-500 group-hover:text-emerald-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all shrink-0 text-sm"
+            ></i>
           </a>
         </div>
       </section>
     </main>
 
     <!-- ======================================================
-       RODAPÉ
-       ====================================================== -->
-    <footer>
-      <div class="footer-inner">
-        <p class="footer-copy">
-          © 2026 <strong>Iago Fonseca Régis</strong> — Portfólio desenvolvido na
-          disciplina de HTML/CSS.
+         RODAPÉ
+         ====================================================== -->
+    <footer class="border-t border-slate-800/80 bg-slate-950/90">
+      <div
+        class="max-w-5xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-slate-400"
+      >
+        <p class="text-center sm:text-left">
+          © 2026 <strong class="text-white">Iago Fonseca Régis</strong> —
+          Portfólio desenvolvido na disciplina de HTML/CSS.
         </p>
-        <span class="footer-badge">3º Bimestre · 2026</span>
+        <span
+          class="px-3 py-1 rounded-full text-xs font-medium bg-slate-900 text-emerald-400 border border-slate-800"
+        >
+          3º Bimestre · 2026
+        </span>
       </div>
     </footer>
   </body>
